@@ -1,0 +1,192 @@
+{
+  "contactBar": {
+    "contactItems": [
+      {
+        "type": "email",
+        "label": "pasan62nanayakkara@gmail.com",
+        "icon": "/images/icon/mail-icon.svg",
+        "link": "mailto:pasan62nanayakkara@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+94-76 1913194",
+        "icon": "/images/icon/call-icon.svg",
+        "link": "tel:+94761913194"
+      },
+      {
+        "type": "website",
+        "label": "www.ravindu.qzz.io",
+        "icon": "/images/icon/web-icon.svg",
+        "link": "https://www.ravindu.qzz.io"
+      }
+    ],
+    "socialItems": [
+      {
+        "platform": "behance",
+        "icon": "/images/icon/behance-icon.png",
+        "link": "https://www.behance.net/ravindu_nanayakkara"
+      },
+      {
+        "platform": "dribbble",
+        "icon": "/images/icon/dribble-icon.svg",
+        "link": "https://dribbble.com/ravindu_62"
+      },
+      {
+        "platform": "linkedin",
+        "icon": "/images/icon/linkedin-icon.svg",
+        "link": "https://www.linkedin.com/in/ravindu-nanayakkara-7a50a624b/"
+      },
+      {
+        "platform": "github",
+        "icon": "/images/icon/github-icon.png",
+        "link": "https://github.com/Ravindu62"
+      }
+    ]
+  },
+  "educationData": {
+    "education": [
+      {
+        "title": "G.C.E Ordinary Level - 2017",
+        "institution": "St. Aloysius College, Galle",
+        "results": "Achieved 8 A passes and 1 B pass in the first attempt"
+      },
+      {
+        "title": "G.C.E Advanced Level - 2020",
+        "institution": "St. Aloysius College, Galle",
+        "results": "Achieved 3 A passes in Art Scheme in the first attempt"
+      },
+      {
+        "title": "BSc.(Hons) in Information Technology - 2026",
+        "institution": "University of Colombo School of Computing (UCSC)",
+        "results": "Current GPA - 3.61 and Expected to graduate in 2026"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Microsoft 365",
+        "icon": "/images/home/education-skill/f066c084e6b6ea068ef91db9b0f33c3e.jpg",
+        "rating": 4
+      },
+      {
+        "name": "Teams",
+        "icon": "/images/home/education-skill/Microsoft_Office_Teams_(2019–2025).svg.png",
+        "rating": 5
+      },{
+        "name": "Trello",
+        "icon": "/images/home/education-skill/Trello_icon-icons.com_66775.webp",
+        "rating": 3
+      },{
+        "name": "Confluence",
+        "icon": "/images/home/education-skill/confluence-1.svg",
+        "rating": 3
+      },{
+        "name": "MS Project Planer",
+        "icon": "/images/home/education-skill/Microsoft_Project_(2019–present).svg.png",
+        "rating": 5
+      },
+      {
+        "name": "Outlook",
+        "icon": "/images/home/education-skill/Microsoft_Outlook_Icon_(2025–present).svg.png",
+        "rating": 4
+      },{
+        "name": "Jira",
+        "icon": "/images/home/education-skill/Atlassian-Logo-2010s1.png",
+        "rating": 4
+      },
+      {
+        "name": "Asana",
+        "icon": "/images/home/education-skill/asana-1.svg",
+        "rating": 3
+      },{
+        "name": "HTML",
+        "icon": "/images/home/education-skill/Other-html-5-icon.png",
+        "rating": 3
+      },{
+        "name": "CSS",
+        "icon": "/images/home/education-skill/5968242.png",
+        "rating": 3
+      },{
+        "name": "JavaScript",
+        "icon": "/images/home/education-skill/470-4707396_javascript-icon-html-css-js-icons.png",
+        "rating": 3
+      },{
+        "name": "GitHub",
+        "icon": "/images/home/education-skill/25231.png",
+        "rating": 3
+      },{
+        "name": "Draw.io",
+        "icon": "/images/home/education-skill/draw.png",
+        "rating": 3
+      },{
+        "name": "Python",
+        "icon": "/images/home/education-skill/Python-logo-notext.svg.webp",
+        "rating": 3
+      },{
+        "name": "Canva",
+        "icon": "/images/home/education-skill/canva-icon.webp",
+        "rating": 3
+      },{
+        "name": "Figma",
+        "icon": "/images/home/education-skill/figma-icon.svg",
+        "rating": 3
+      },{
+        "name": "Adobe Photoshop",
+        "icon": "/images/home/education-skill/Adobe_Photoshop_icon.svg.png",
+        "rating": 3
+      },{
+        "name": "Adobe Illustrator",
+        "icon": "/images/home/education-skill/adobe_Illustrator.svg.png",
+        "rating": 3
+      },{
+        "name": "Capcut",
+        "icon": "/images/home/education-skill/capcut-icon.webp",
+        "rating": 3
+      },{
+        "name": "Postman",
+        "icon": "/images/home/education-skill/postman-icon.svg",
+        "rating": 3
+      }
+    ]
+  },
+  "contactLinks": {
+    "socialLinks": [
+      {
+        "title": "Dribble",
+        "href": "/"
+      },{
+        "title": "Behance",
+        "href": "/"
+      },{
+        "title": "GitHub",
+        "href": "/"
+      },{
+        "title": "Instagram",
+        "href": "/"
+      },
+      {
+        "title": "Medium",
+        "href": "https://medium.com/@pasan62nanayakkara"
+      },
+      {
+        "title": "Facebook",
+        "href": "/"
+      },
+      {
+        "title": "LinkedIn",
+        "href": "/"
+      }
+    ],
+    "contactInfo": [
+      {
+        "type": "email",
+        "label": "pasan62nanayakkara@gmail.com",
+        "link": "mailto:pasan62nanayakkara@gmail.com"
+      },
+      {
+        "type": "phone",
+        "label": "+94-76 1913194",
+        "link": "tel:+94761913194"
+      }
+    ]
+  }
+}
